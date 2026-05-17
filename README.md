@@ -16,4 +16,4 @@
 
 ## 在线预览
 
-访问 `https://pengji-king.github.io/<repo-name>/` 查看展示页面。
+**在线预览：** https://pengji-king.github.io/juanhujuxi/
