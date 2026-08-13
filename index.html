@@ -118,6 +118,9 @@
   .video-wrap { overflow:hidden; background:#0e1815; border-radius:18px; box-shadow:0 18px 45px rgba(0,0,0,.18); }
   .video-wrap video { width:100%; display:block; aspect-ratio:16/9; }
   .video-meta { display:flex; justify-content:space-between; gap:1rem; padding:1rem 1.2rem; color:#d7e3dd; font-size:.88rem; }
+  .quality-switch { display:flex; align-items:center; gap:.45rem; }
+  .quality-btn { border:1px solid #6f847b; background:transparent; color:#d7e3dd; padding:.28rem .7rem; border-radius:999px; cursor:pointer; font:inherit; }
+  .quality-btn.active { border-color:#fff; background:#fff; color:#17382f; }
   .gallery-2026 { display:grid; grid-template-columns:repeat(4,1fr); gap:.75rem; margin-top:2rem; }
   .gallery-2026 img { width:100%; height:185px; object-fit:cover; border-radius:12px; cursor:pointer; }
 
@@ -210,12 +213,17 @@
     <h2 class="section-title">从“学生”到“老师”</h2>
     <p class="section-text">列车向大山深处开去。两分十三秒的纪实影像，记录课堂、实验、艺术活动与家访，也记录连接人与人的那份纯粹渴望。</p>
     <div class="video-wrap">
-      <video controls preload="metadata" playsinline poster="images/2026/video-poster.jpg">
-        <source src="media/2026/juxi-summer-2026.mp4" type="video/mp4">
-        <track default kind="subtitles" srclang="zh" label="简体中文" src="media/2026/juxi-summer-2026.vtt">
+      <video id="year-video" controls preload="metadata" playsinline poster="images/2026/video-poster.jpg">
+        <source src="media/2026/juxi-summer-2026-480p.mp4" type="video/mp4">
         您的浏览器暂不支持在线播放，请下载视频后观看。
       </video>
-      <div class="video-meta"><span>2026 浙江大学—莒溪小学科学夏令营</span><span>720p · 中文字幕 · 02:13</span></div>
+      <div class="video-meta">
+        <span>2026 浙江大学—莒溪小学科学夏令营 · 02:13</span>
+        <span class="quality-switch" aria-label="视频清晰度">
+          <button class="quality-btn active" type="button" data-src="media/2026/juxi-summer-2026-480p.mp4">流畅 480p</button>
+          <button class="quality-btn" type="button" data-src="media/2026/juxi-summer-2026.mp4">清晰 720p</button>
+        </span>
+      </div>
     </div>
     <div class="gallery-2026">
       <img src="images/2026/dna-class.jpg" alt="生物课堂实验">
@@ -422,6 +430,23 @@ document.querySelectorAll('.photo-grid img, .course-card img, .gallery-2026 img'
 // Nav scroll effect
 window.addEventListener('scroll', () => {
   document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 80);
+});
+
+// Switch quality without losing playback position.
+const yearVideo = document.getElementById('year-video');
+document.querySelectorAll('.quality-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    if (button.classList.contains('active')) return;
+    const currentTime = yearVideo.currentTime;
+    const wasPlaying = !yearVideo.paused;
+    yearVideo.src = button.dataset.src;
+    yearVideo.load();
+    yearVideo.addEventListener('loadedmetadata', () => {
+      yearVideo.currentTime = Math.min(currentTime, yearVideo.duration || currentTime);
+      if (wasPlaying) yearVideo.play().catch(() => {});
+    }, { once: true });
+    document.querySelectorAll('.quality-btn').forEach(item => item.classList.toggle('active', item === button));
+  });
 });
 </script>
 
