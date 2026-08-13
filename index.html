@@ -123,6 +123,18 @@
   .quality-btn.active { border-color:#fff; background:#fff; color:#17382f; }
   .gallery-2026 { display:grid; grid-template-columns:repeat(4,1fr); gap:.75rem; margin-top:2rem; }
   .gallery-2026 img { width:100%; height:185px; object-fit:cover; border-radius:12px; cursor:pointer; }
+  .year-divider {
+    position:relative; min-height:380px; display:flex; align-items:center; justify-content:center;
+    color:#fff; text-align:center; overflow:hidden;
+    background:linear-gradient(120deg,rgba(12,39,65,.94),rgba(39,91,119,.84)),url('images/01-aerial-school.jpg') center/cover;
+  }
+  .year-divider::before { content:""; position:absolute; inset:18px; border:1px solid rgba(255,255,255,.25); border-radius:18px; }
+  .year-divider-content { position:relative; z-index:1; max-width:720px; padding:4rem 2rem; }
+  .year-kicker { font-size:.82rem; letter-spacing:.24em; text-transform:uppercase; opacity:.75; }
+  .year-number { font-family:Georgia,"Times New Roman",serif; font-size:clamp(5rem,14vw,9rem); line-height:.9; font-weight:400; margin:.6rem 0 1rem; }
+  .year-divider h2 { font-size:clamp(1.35rem,3vw,2rem); font-weight:500; letter-spacing:.08em; }
+  .year-divider p { max-width:570px; margin:1rem auto 0; color:rgba(255,255,255,.78); }
+  .year-divider a { display:inline-block; margin-top:1.6rem; color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.6); }
 
   @media (max-width: 640px) {
     section { padding: 3rem 1.2rem; }
@@ -146,7 +158,7 @@
   <div class="nav-inner">
     <a href="#year-2026">2026 新篇</a>
     <a href="#video-2026">年度影像</a>
-    <a href="#overview">项目概况</a>
+    <a href="#year-2025">2025 回顾</a>
     <a href="#courses">支教课程</a>
     <a href="#heritage">非遗体验</a>
     <a href="#typhoon">台风应急</a>
@@ -235,6 +247,17 @@
       <img src="images/2026/family-visit.jpg" alt="家访合影">
       <img src="images/2026/juxi-landscape.jpg" alt="莒溪山水">
     </div>
+  </div>
+</section>
+
+<!-- Year divider -->
+<section id="year-2025" class="year-divider" aria-labelledby="year-2025-title">
+  <div class="year-divider-content">
+    <div class="year-kicker">Previous Chapter · 往届回顾</div>
+    <div class="year-number">2025</div>
+    <h2 id="year-2025-title">从这里，回到故事的上一章</h2>
+    <p>三大科学主题班、非遗体验、台风应急与乡村调研，共同构成“鹃湖毓秀共莒溪”的 2025 年实践记忆。</p>
+    <a href="#year-2026">↑ 返回 2026 新篇</a>
   </div>
 </section>
 
