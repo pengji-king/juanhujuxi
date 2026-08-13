@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>鹃湖毓秀共莒溪 — 2025年浙江大学国际校区赴温州苍南社会实践</title>
+<title>鹃湖毓秀共莒溪 — 浙江大学国际校区赴温州苍南社会实践</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -101,11 +101,38 @@
   .nav a:hover { color: #fff; }
   .nav.scrolled a:hover { color: #4a90a4; }
 
+  /* ── 2026 Feature ── */
+  .year-switch { display:flex; justify-content:center; gap:.65rem; margin-top:1.6rem; }
+  .year-switch a { color:#fff; text-decoration:none; border:1px solid rgba(255,255,255,.55); border-radius:999px; padding:.38rem 1rem; font-size:.9rem; }
+  .year-switch a.active { color:#17384a; background:#fff; }
+  .feature-2026 { background:linear-gradient(180deg,#f4f0e5 0%,#fafaf8 100%); }
+  .feature-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:2rem; align-items:center; }
+  .eyebrow { display:inline-block; padding:.25rem .7rem; border-radius:999px; background:#dceadf; color:#346649; font-size:.82rem; font-weight:600; letter-spacing:.08em; }
+  .lead-2026 { font-family:"Songti SC","Noto Serif SC",serif; font-size:clamp(1.8rem,4vw,3rem); line-height:1.35; color:#193f37; margin:1rem 0; }
+  .feature-photo { min-height:390px; border-radius:24px; background:url('images/2026/juxi-landscape.jpg') center/cover; box-shadow:0 20px 45px rgba(35,65,49,.18); }
+  .note { margin-top:1rem; padding:1rem 1.2rem; border-left:3px solid #c8804f; background:#fff8ef; color:#75543e; border-radius:0 10px 10px 0; }
+  .tracks { display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; margin:2rem 0; }
+  .track { padding:1.5rem; border-radius:16px; background:#fff; box-shadow:0 8px 26px rgba(27,62,52,.07); }
+  .track h3 { color:#245c4b; margin-bottom:.5rem; }
+  .track small { color:#bd7143; font-weight:600; letter-spacing:.08em; }
+  .video-wrap { overflow:hidden; background:#0e1815; border-radius:18px; box-shadow:0 18px 45px rgba(0,0,0,.18); }
+  .video-wrap video { width:100%; display:block; aspect-ratio:16/9; }
+  .video-meta { display:flex; justify-content:space-between; gap:1rem; padding:1rem 1.2rem; color:#d7e3dd; font-size:.88rem; }
+  .gallery-2026 { display:grid; grid-template-columns:repeat(4,1fr); gap:.75rem; margin-top:2rem; }
+  .gallery-2026 img { width:100%; height:185px; object-fit:cover; border-radius:12px; cursor:pointer; }
+
   @media (max-width: 640px) {
     section { padding: 3rem 1.2rem; }
     .nav { padding: .6rem 1rem; }
     .nav-inner { gap: .8rem; }
     .nav a { font-size: .8rem; }
+    .nav a:nth-child(n+5) { display:none; }
+    .feature-grid { grid-template-columns:1fr; }
+    .feature-photo { min-height:260px; }
+    .tracks { grid-template-columns:1fr; }
+    .gallery-2026 { grid-template-columns:repeat(2,1fr); }
+    .gallery-2026 img { height:145px; }
+    .video-meta { display:block; }
   }
 </style>
 </head>
@@ -114,6 +141,8 @@
 <!-- Nav -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
+    <a href="#year-2026">2026 新篇</a>
+    <a href="#video-2026">年度影像</a>
     <a href="#overview">项目概况</a>
     <a href="#courses">支教课程</a>
     <a href="#heritage">非遗体验</a>
@@ -127,10 +156,75 @@
   <div class="hero-content">
     <h1>鹃湖毓秀共莒溪</h1>
     <p class="subtitle">浙江大学国际联合学院赴温州苍南暑期社会实践</p>
-    <p class="meta">2025 年 7 月 · 浙江省温州市苍南县莒溪镇</p>
+    <p class="meta">2025—2026 · 浙江省温州市苍南县莒溪镇</p>
+    <div class="year-switch"><a href="#year-2026" class="active">2026</a><a href="#overview">2025</a></div>
   </div>
   <div class="scroll-hint">↓ 向下滚动</div>
 </header>
+
+<!-- 2026 -->
+<section id="year-2026" class="feature-2026">
+  <div class="section-inner">
+    <div class="feature-grid">
+      <div>
+        <span class="eyebrow">2026 · 第五年再赴莒溪</span>
+        <h2 class="lead-2026">山水有相逢，课堂亦有情</h2>
+        <p class="section-text">2026 年 7 月，浙江大学国际校区支教团再次走进苍南县莒溪小学，以五天科学夏令营续写跨越山海的约定。课程从生物与工程两条主线出发，让孩子在实验、建造和表达中认识世界，也让青年在家访与陪伴中重新理解教育。</p>
+        <div class="note"><b>风雨之后，约定照常。</b>受台风影响，团队调整并推迟出发时间；安全条件允许后，课程于 7 月 14 日正式启幕。</div>
+      </div>
+      <div class="feature-photo" role="img" aria-label="莒溪山水与村落"></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-num">5</div><div class="stat-label">天科学之约</div></div>
+      <div class="stat"><div class="stat-num">2</div><div class="stat-label">主题班级</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-label">拓展与兴趣方向</div></div>
+      <div class="stat"><div class="stat-num">2</div><div class="stat-label">轮家访调研</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="courses-2026" style="background:#fff;">
+  <div class="section-inner">
+    <div class="section-label">2026 课程图谱</div>
+    <h2 class="section-title">用好奇追问，用双手验证</h2>
+    <div class="tracks">
+      <article class="track"><small>BIOLOGY</small><h3>生物班</h3><p>从植物生理、人体稳态与微生物，到遗传、DNA 和进化适应。孩子们开展娃娃菜染色、手部微生物培养、心率测量与香蕉 DNA 提取，让抽象生命科学变得可见、可触。</p></article>
+      <article class="track"><small>ENGINEERING</small><h3>工程班</h3><p>从河流地貌到浮力、液压与空气动力学。粘土塑造山川，泡沫船挑战承重，针管与纸板搭起液压起重机，纸飞机在气流中持续“冲浪”。</p></article>
+      <article class="track"><small>AI & LANGUAGE</small><h3>AI 与英语</h3><p>学生化身“AI 中枢”，通过外星人卡片理解监督学习、泛化与数据偏差；又为经典动画配音，在角色演绎中突破语言边界。</p></article>
+      <article class="track"><small>ARTS & SPORTS</small><h3>兴趣与表达</h3><p>街舞、水彩、手链编织、音乐鉴赏、足球与乒乓球共同构成多彩下午。课程不仅传递知识，也保护每一种兴趣与表达。</p></article>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><h4>7 月 14 日 · 相遇</h4><p>开营、破冰与班级初体验；英语配音、街舞和手工让陌生感在笑声中消融。</p></div>
+      <div class="tl-item"><h4>7 月 15 日 · 动手</h4><p>植物运输与叶脉书签、浮力船模承重挑战，知识第一次在手中成形。</p></div>
+      <div class="tl-item"><h4>7 月 16 日 · 探索</h4><p>微生物与人体免疫、河流地貌与防灾避险、AI 分类实验，并走进学生家庭开展调研。</p></div>
+      <div class="tl-item"><h4>7 月 17 日 · 创造</h4><p>香蕉 DNA 提取、液压起重机、英语配音与水彩课堂；第二轮家访继续倾听成长愿望。</p></div>
+      <div class="tl-item"><h4>7 月 18 日 · 回响</h4><p>五天课程落幕。知识、作品与共同生活的记忆，成为连接校园与山野的长久回声。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="video-2026" class="feature-2026">
+  <div class="section-inner">
+    <div class="section-label">2026 年度影像</div>
+    <h2 class="section-title">从“学生”到“老师”</h2>
+    <p class="section-text">列车向大山深处开去。两分十三秒的纪实影像，记录课堂、实验、艺术活动与家访，也记录连接人与人的那份纯粹渴望。</p>
+    <div class="video-wrap">
+      <img src="images/2026/video-poster.jpg" alt="2026 科学夏令营年度影像封面" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;">
+      <div class="video-meta"><span>2026 浙江大学—莒溪小学科学夏令营</span><span>完整影像稍后上线 · 02:13</span></div>
+    </div>
+    <div class="gallery-2026">
+      <img src="images/2026/dna-class.jpg" alt="生物课堂实验">
+      <img src="images/2026/engineering-class.jpg" alt="工程课堂">
+      <img src="images/2026/ai-class.jpg" alt="AI 课堂">
+      <img src="images/2026/group-work.jpg" alt="学生小组实践">
+      <img src="images/2026/student-showcase.jpg" alt="学生展示作品">
+      <img src="images/2026/home-visit.jpg" alt="家访调研">
+      <img src="images/2026/family-visit.jpg" alt="家访合影">
+      <img src="images/2026/juxi-landscape.jpg" alt="莒溪山水">
+    </div>
+  </div>
+</section>
 
 <!-- Overview -->
 <section id="overview">
@@ -300,7 +394,7 @@
 
 <!-- Footer -->
 <footer>
-  <p>浙江大学国际联合学院（海宁国际校区）· 鹃湖毓秀共莒溪社会实践团 · 2025 年 7 月</p>
+  <p>浙江大学国际联合学院（海宁国际校区）· 鹃湖毓秀共莒溪社会实践团 · 2025—2026</p>
   <p style="margin-top:.5rem;">项目成员：王鹏基（队长）、陈中瑜、丁晨洋、郭嘉琪、黄知之、赖伟杰、李正仪、李子木、刘同桐、陆崇彦、任致和、沈伊扬、汤昊橙、王晨宇、王惠童、虞明朗、张茹涵、赵鸿硕、赵一先、郑莞琪</p>
   <p style="margin-top:.5rem;"><a href="https://github.com/pengji-king">pengji-king @ GitHub</a></p>
 </footer>
@@ -312,7 +406,7 @@
 
 <script>
 // Lightbox
-document.querySelectorAll('.photo-grid img, .course-card img').forEach(img => {
+document.querySelectorAll('.photo-grid img, .course-card img, .gallery-2026 img').forEach(img => {
   img.addEventListener('click', e => {
     e.stopPropagation();
     const lb = document.getElementById('lightbox');
